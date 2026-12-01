@@ -4,3 +4,8 @@ persist.sys.activity_anim_perf_override=true
 # Camera
 ro.camerax.extensions.enabled=true
 ro.product.mod_device=agate_global
+
+# IMS
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
