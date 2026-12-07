@@ -793,6 +793,7 @@ vendor/bin/batterysecret
 vendor/etc/init/init.batterysecret.rc
 
 # Connectivity
+vendor/bin/conninfra_loader
 vendor/firmware/conninfra.cfg
 
 # Connectivity (firmware) - from tecno
@@ -1354,6 +1355,7 @@ vendor/firmware/aw8697_haptic.bin
 # vendor-modules
 vendor/etc/init/init.bt_drv.rc
 vendor/etc/init/init.connfem.rc
+vendor/etc/init/init.conninfra.rc
 vendor/etc/init/init.gps_drv.rc
 vendor/etc/init/init.wlan_drv.rc
 

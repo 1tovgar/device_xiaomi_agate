@@ -326,10 +326,6 @@ PRODUCT_COPY_FILES += \
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
 
-# Connectivity
-PRODUCT_PACKAGES += \
-    conninfra_loader
-
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt6893 \
