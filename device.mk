@@ -216,8 +216,8 @@ PRODUCT_PACKAGES += \
     SettingsProviderResOverlayAgate \
     SystemUIOverlayAgate \
     FrameworksResOverlayAgate \
-    Launcher3QuickStepOverlayAgate \
-    CarrierConfigOverlayAgate
+    Launcher3QuickStepOverlayAgate
+
 
 PRODUCT_PACKAGES += \
     LineageApertureOverlayAgate \
