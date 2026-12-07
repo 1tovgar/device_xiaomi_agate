@@ -19,7 +19,8 @@ class TcpSettingsFragment : PreferenceFragment(), Preference.OnPreferenceChangeL
         addPreferencesFromResource(R.xml.tcp_settings)
 
         pref = findPreference<ListPreference>(TcpUtils.PREF_KEY)!!
-        val saved = TcpUtils.getSavedChoice(requireContext())
+        val ctx = preferenceManager.context
+        val saved = TcpUtils.getSavedChoice(ctx)
         pref.value = saved
         updateSummary(saved)
         pref.onPreferenceChangeListener = this
@@ -28,7 +29,7 @@ class TcpSettingsFragment : PreferenceFragment(), Preference.OnPreferenceChangeL
     override fun onPreferenceChange(preference: Preference, newValue: Any?): Boolean {
         if (preference.key != TcpUtils.PREF_KEY) return false
         val requested = newValue as? String ?: return false
-        val applied = TcpUtils.apply(requireContext(), requested)
+        val applied = TcpUtils.apply(preferenceManager.context, requested)
         pref.value = applied
         updateSummary(applied)
         return false
