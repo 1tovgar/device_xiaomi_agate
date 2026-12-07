@@ -31,4 +31,12 @@
         <item>9</item>
         <item>10</item>
     </string-array>
+    <string-array name="tcp_congestion_entries">
+        <item>@string/tcp_congestion_bbr</item>
+        <item>@string/tcp_congestion_cubic</item>
+    </string-array>
+    <string-array name="tcp_congestion_values">
+        <item>bbr</item>
+        <item>cubic</item>
+    </string-array>
 </resources>

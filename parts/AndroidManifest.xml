@@ -122,6 +122,22 @@
             android:permission="RefreshService">
         </service>
 
+        <activity
+            android:name=".tcp.TcpSettingsActivity"
+            android:label="@string/tcp_congestion_title"
+            android:theme="@style/Theme.SubSettingsBase"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.system" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/tcp_congestion_summary" />
+        </activity>
+
     </application>
 
 </manifest>

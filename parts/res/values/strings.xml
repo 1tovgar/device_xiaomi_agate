@@ -65,6 +65,12 @@
      <string name="action_sleep">Turn off screen</string>
      <string name="gesture_unavailable">Unavailable on device</string>
 
+     <!-- TCP congestion control -->
+     <string name="tcp_congestion_title">TCP congestion control</string>
+     <string name="tcp_congestion_summary">Choose the TCP congestion algorithm. BBR can improve throughput and latency on many networks; Cubic is the conservative fallback.</string>
+     <string name="tcp_congestion_bbr">BBR (recommended)</string>
+     <string name="tcp_congestion_cubic">Cubic (fallback)</string>
+
      <!-- Common -->
      <string name="unknown">Unknown</string>
 </resources>

@@ -942,3 +942,14 @@ service vendor.audio-hal /vendor/bin/hw/android.hardware.audio.service
     ioprio rt 4
     task_profiles ProcessCapacityHigh HighPerformance
     socket audio_hw_socket seqpacket 0666 system system
+
+# TCP congestion control (BBR default, cubic fallback)
+on boot
+    write /proc/sys/net/core/default_qdisc fq
+    write /proc/sys/net/ipv4/tcp_congestion_control bbr
+
+on property:persist.sys.tcp.congestion=cubic
+    write /proc/sys/net/ipv4/tcp_congestion_control cubic
+
+on property:persist.sys.tcp.congestion=bbr
+    write /proc/sys/net/ipv4/tcp_congestion_control bbr
